@@ -1,0 +1,22 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    margin-top: 100px;
+    background-color: #f0f8ff;
+}
+
+h1 {color:rgb(12, 8, 231)}
+p {color: peru;}
+button {
+    padding: 12px 25px;
+    font-size: 16px;
+    background-color: rgb(11, 219, 39);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #5555ff;
+}
